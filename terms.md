@@ -1,3 +1,5 @@
+[English version below](#english)
+
 # Conditions générales d’utilisation et de vente — Itadaki
 
 **Dernière mise à jour :** 27/09/2026
@@ -94,3 +96,106 @@ En cas de réclamation, contacte d’abord **itadaki.app@gmail.com** afin de rec
 À défaut d’accord, tu peux recourir gratuitement à un médiateur de la consommation
 
 À défaut de résolution amiable, le litige sera porté devant les tribunaux compétents selon les règles de droit commun.
+
+---
+
+<a id="english"></a>
+
+# Terms of Use and Sale — Itadaki (English)
+
+**Last updated:** September 27, 2026
+
+*Translation of the French version above.*
+
+These terms (the “Terms”) govern the use of the Itadaki app (the “App”) and the purchase of subscriptions through Google Play. By using the App, you accept these Terms.
+
+## 1) Publisher
+**Publisher:** Axel Legué (independent developer)
+**Contact:** itadaki.app@gmail.com
+**Country:** France
+
+## 2) Purpose
+Itadaki is an app for managing recipes and helping you plan meals (meal plans, shopping list, etc.). In particular, it offers:
+- **AI recipe import** from photos;
+- **recipe import from a link** (websites and social media posts);
+- **backup** of your data to a file, Google Drive or a WebDAV server.
+
+## 3) Access to the App
+- The App is available on Android through Google Play. It requires an Internet connection for some features (AI or link import, online backup, purchases).
+- The App can be used **without an account**. An **optional Google sign-in** lets you keep your usage counters from one device to another.
+- The App is offered in a **free** version, with limited features and quotas, and in a **Premium** version by subscription.
+
+## 4) Free version and quotas
+The free version includes, among other things, a limited number of AI imports and link imports, detailed in the App. These quotas may change; the quotas in force are those shown in the App.
+
+## 5) Rules of use
+You agree to:
+- use the App in accordance with the law and these Terms, for personal, non-commercial use;
+- not attempt to bypass, degrade or disrupt the App or its quotas (fraud, reverse engineering, automation, overloading, etc.);
+- not import content that is unlawful or infringes the rights of others, in particular copyright.
+
+Recipes imported from websites or social media remain the property of their authors. You are responsible for how you use them, which must remain private.
+
+## 6) AI import
+AI import analyzes your photos, or the text of a post, to extract a structured recipe (title, ingredients, steps, etc.).
+- The result may contain **errors or omissions**: you must check and correct it before use, in particular quantities, **allergens** and cooking times.
+- You remain responsible for the content you submit.
+- The processing of photos and text is described in the **Privacy Policy**.
+
+## 7) Premium subscription (terms of sale)
+
+### 7.1 Plans and prices
+Two plans are offered: **monthly** and **annual**. Their price including tax, and any trial offer or promotion, is shown in the App and in Google Play **before purchase**.
+
+For information, on the date these Terms were updated: **€1.99 / month** or **€13.99 / year** (France).
+
+Prices may change. The applicable price is the one shown by Google Play at the time of purchase; if the price increases at renewal, Google Play informs you beforehand, in accordance with its rules.
+
+### 7.2 Payment
+Payment is processed by **Google Play** and charged to your Google account. The publisher never has access to your bank details.
+
+### 7.3 Automatic renewal
+The subscription is **renewed automatically** at the end of each period, for the same duration, unless canceled at least 24 hours before the renewal date.
+
+### 7.4 Changing plans
+You can switch from one plan to the other in the App. Google Play manages how the switch and proration work.
+
+### 7.5 Cancellation
+You can cancel at any time from Google Play:
+Google Play → Profile → Payments & subscriptions → Subscriptions → Itadaki → Cancel subscription.
+
+Uninstalling the App **does not cancel** the subscription. After cancellation, Premium access remains active until the end of the period already paid for.
+
+### 7.6 Right of withdrawal
+In accordance with Article L221-28 13° of the French Consumer Code, by subscribing you request immediate access to the Premium features and **acknowledge that you waive your 14-day right of withdrawal** as soon as they start being provided.
+
+### 7.7 Refunds
+Refund requests are subject to Google Play's rules (see Google Play Help) and to applicable law. For any question: itadaki.app@gmail.com.
+
+## 8) Intellectual property
+The App, its code, design, brand and content (including the sample recipes) are protected by intellectual property law. You have a personal, non-exclusive and non-transferable right of use for as long as you use the App.
+
+The recipes you create belong to you.
+
+## 9) Your data and backups
+Your recipes are stored **on your device**. It is up to you to back them up (file, Google Drive or WebDAV): the publisher cannot restore lost data (change of device, uninstallation, failure, etc.).
+
+The processing of personal data is described in the **Privacy Policy**.
+
+## 10) Availability and liability
+- The App is provided “as is”. We do our best to keep it working properly, but cannot guarantee that it is free of bugs or permanently available, in particular third-party services (Google, AI, imported sites).
+- The meal plans, nutritional information and suggestions are **indicative** and do not constitute medical or dietary advice. If you have an allergy or follow a special diet, always check what recipes contain.
+- We cannot be held liable for indirect damage, or if the App is not used in accordance with these Terms.
+- Nothing in these Terms limits your rights as a consumer, in particular the legal guarantee of conformity for digital content and services (Articles L224-25-1 et seq. of the French Consumer Code).
+
+## 11) Changes and discontinuation
+We may change the App and these Terms. In the event of a significant change, you will be informed in the App. If the App is discontinued, subscribers will be informed within a reasonable time, and subscriptions will be canceled through Google Play.
+
+## 12) Governing law and disputes
+These Terms are governed by **French law**.
+
+If you have a complaint, first contact **itadaki.app@gmail.com** to seek an amicable solution.
+
+If no agreement is reached, you can turn to a consumer mediator free of charge.
+
+If no amicable solution is found, the dispute will be brought before the competent courts under the ordinary rules of law.
