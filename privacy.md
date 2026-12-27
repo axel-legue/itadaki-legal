@@ -1,3 +1,5 @@
+[English version below](#english)
+
 # Politique de confidentialité — Itadaki
 
 **Dernière mise à jour :** 01/10/2026
@@ -107,3 +109,119 @@ Nous mettons en œuvre des mesures raisonnables pour protéger tes données : ch
 
 ## 11) Modifications
 Cette politique peut être mise à jour, notamment en cas d’évolution des fonctionnalités. La date de « Dernière mise à jour » sera modifiée en conséquence et, en cas de changement important, tu en seras informé dans l’application.
+
+---
+
+<a id="english"></a>
+
+# Privacy Policy — Itadaki (English)
+
+**Last updated:** October 1, 2026
+
+*Translation of the French version above.*
+
+Itadaki respects your privacy. This policy explains what data is processed, why, by whom and for how long, as well as the rights you have.
+
+## 1) Data controller
+**Publisher:** Axel Legué (independent developer)
+**Contact:** itadaki.app@gmail.com
+**Country:** France
+
+## 2) Principle: your data stays on your device
+Your recipes, meal plans, shopping lists and preferences are stored **locally on your device**. The publisher has no access to them.
+
+The app works **without an account**. An **optional sign-in** (Google or email) is offered (see section 3.2). Some features rely on third-party services, described below.
+
+## 3) Data processed
+
+### 3.1 Data you provide
+- **Recipe content** you enter or edit (title, ingredients, steps, photos, etc.): stored only on your device.
+- **Photos** taken or chosen for **AI recipe import**: sent to the AI service for analysis (see section 6).
+- **Recipe links (URLs)** and, for social media posts (e.g. Instagram, TikTok), **the text of the post**: sent to the AI service when the link import requires it (see section 6).
+- **WebDAV credentials** (server address, username, password) if you set up this backup: stored on your device, with the password encrypted.
+
+### 3.2 Sign-in (optional)
+You can sign in **with Google** or **with your email address**:
+- **with Google**, we receive through **Firebase Authentication**: a **unique identifier**, your **email address** and your **display name**;
+- **with your email**, your address is passed to our provider **Brevo** to send you a **single-use sign-in code**. This code is kept in hashed (unreadable) form for 24 hours at most. A Firebase Authentication account is created with your email address, and a non-reversible fingerprint of that address is kept to link your later sign-ins to the same account.
+
+This account is only used to keep your **usage counters** (number of AI imports and web imports used) in **Cloud Firestore**, so that they follow your account from one device to another. **Your recipes are not sent to our servers.**
+
+### 3.3 Backup (optional, at your initiative)
+You can export or back up your data:
+- **to a file** in the location of your choice;
+- **to Google Drive**: the backup is placed in a **private folder reserved for the app** (`drive.appdata` permission); the app has no access to the rest of your Drive;
+- **to a WebDAV server** of your choice.
+
+These backups are sent directly from your device to the chosen service; the publisher has no access to them. How long they are kept depends on that service and on you.
+
+### 3.4 Data collected automatically
+- **Diagnostics (Firebase Crashlytics)**: crash reports and non-blocking error reports (e.g. a failed purchase, sign-in or AI import), stack trace, device model, Android and app versions, as well as technical information useful for diagnosis (subscription status, installation source, Play Store version) and the steps on the subscription screen (display, start, success or failure of a purchase) that precede the error.
+- **Account identifier**: if you are signed in, diagnostic reports are associated with your account's **technical identifier** (never with your email or name), so that we can find and fix a problem you report to us.
+- **Purchases (Google Play Billing)**: your subscription status and transaction information, managed by Google Play. The publisher **never** receives your bank details.
+- **Service protection (Firebase App Check / Play Integrity)**: checks that requests come from the genuine app, to prevent abuse of the AI services.
+- **Remote configuration (Firebase Remote Config)**: retrieval of the app's technical settings (e.g. choice of AI model).
+
+The app **shows no ads**, uses **no audience measurement tool** or advertising tracker, and does not sell your data.
+
+## 4) Purposes and legal bases (GDPR)
+
+| Purpose | Data | Legal basis |
+|---|---|---|
+| Provide the app's features (recipes, meal plans, shopping list) | Content you enter (local) | Performance of the contract |
+| Import a recipe with AI (photo or link) | Photos, URL, post text | Performance of the contract (feature you trigger) |
+| Sign-in (Google or email) and syncing of usage counters | Identifier, email, name (Google), hashed sign-in code, counters | Performance of the contract |
+| Google Drive / WebDAV backup | Your exported data, WebDAV credentials | Performance of the contract (at your request) |
+| Manage subscriptions | Subscription status, transactions | Performance of the contract and legal obligations |
+| Fix bugs and ensure stability | Diagnostic data | Legitimate interest |
+| Protect the service against abuse | Device and app integrity data | Legitimate interest |
+
+## 5) Recipients and processors
+We neither sell nor rent your data. It may be processed by:
+- **Google Firebase** (Authentication, Cloud Firestore, Crashlytics, App Check, Remote Config, Firebase AI Logic);
+- **Google Cloud** (Cloud Functions, europe-west1 region, and the Gemini API through Vertex AI) for AI import and email sign-in;
+- **Google** (Gemini API, through Firebase AI Logic) for AI import;
+- **Brevo** (France) to send sign-in codes by email;
+- **Google Play** (payments and subscriptions);
+- **Google Drive** or **your WebDAV server**, only if you turn on the corresponding backup.
+
+Google's services may process data **outside the European Union**, including in the United States. These transfers are governed by appropriate safeguards (EU–US Data Privacy Framework and/or the European Commission's standard contractual clauses), in accordance with Google's terms.
+
+## 6) AI import: photos, links and text
+When you start an AI import:
+- the **photos** (or the **text of the post** and its **URL** for a link import) are sent to **Google Gemini** to extract a structured recipe, through our **Cloud Functions** (Vertex AI) or through **Firebase AI Logic** depending on your plan;
+- **the publisher keeps no copy** of this content on its servers (only your usage counters are updated); the resulting recipe and the photos stay on your device;
+- Google processes this content to generate the response, under its own terms applicable to the Gemini API;
+- the result may contain errors: check and correct it before use (quantities, allergens, cooking, etc.).
+
+> Tip: avoid photographing anything that contains personal information (faces, addresses, official documents).
+
+## 7) Retention periods
+- **Recipes and content you enter**: on your device, until you delete them or uninstall the app.
+- **Photos and text sent to the AI**: not kept by the publisher; processed by Google for as long as it takes to generate the response, under its terms.
+- **Account, usage counters and email address fingerprint** (if you signed in): until your account is deleted on request (see section 8).
+- **Email sign-in codes**: 24 hours at most.
+- **Diagnostic data (Crashlytics)**: 90 days.
+- **Purchases and subscriptions**: according to Google Play's rules and legal obligations (accounting in particular).
+- **Drive / WebDAV backups**: for as long as you keep them on the chosen service.
+
+## 8) Your rights
+Under the GDPR and the French Data Protection Act, you have the rights of **access**, **rectification**, **erasure**, **restriction**, **objection** and **portability**, the right to **withdraw your consent** at any time, and the right to set instructions about what happens to your data after your death.
+
+To exercise these rights, or to **request the deletion of your account and the associated data**: **itadaki.app@gmail.com**. State the email address you used to sign in (Google account or email sign-in). We reply within one month.
+
+You can also, at any time and without contacting us:
+- **sign out** of your account in the app;
+- delete your recipes or **uninstall the app** to erase local data;
+- if you signed in with Google, revoke Itadaki's access to your Google account from your Google account settings (Security → Third-party apps).
+
+If you believe your rights are not being respected, you can lodge a complaint with the **CNIL**, the French data protection authority (www.cnil.fr).
+
+## 9) Minors
+The app is intended for a general audience. If you are under 15, ask a parent for permission before signing in or subscribing.
+
+## 10) Security
+We take reasonable measures to protect your data: encrypted communications (HTTPS), local encryption of the WebDAV password, App Check verification, and minimization of the data collected. However, no system is infallible.
+
+## 11) Changes
+This policy may be updated, in particular when features change. The “Last updated” date will be changed accordingly and, in the event of a significant change, you will be informed in the app.
