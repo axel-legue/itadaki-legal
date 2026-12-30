@@ -1,3 +1,6 @@
+---
+title: "Politique de confidentialité"
+---
 [English version below](#english)
 
 # Politique de confidentialité — Itadaki

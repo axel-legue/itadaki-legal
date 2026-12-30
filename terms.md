@@ -1,3 +1,6 @@
+---
+title: "Conditions générales d’utilisation et de vente"
+---
 [English version below](#english)
 
 # Conditions générales d’utilisation et de vente — Itadaki
